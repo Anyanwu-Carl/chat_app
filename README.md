@@ -15,7 +15,7 @@ This project shows how to integrate Firebase Authentication and a real-time data
 
 ## 📸 Screenshots
 ![Login Screen & Register Screen](https://github.com/Anyanwu-Carl/chat_app/blob/9d5d58e69124033c1ad414f38db3b8eae93eec3e/1.png)
-![Chat Screen](screenshots/chat.png)
+![Chat Screen](https://github.com/Anyanwu-Carl/chat_app/blob/dbd90740bc0afa9d909a9bb5437c42a731b778d9/2.png)
 
 ## ▶️ How to Run
 1. Clone the repo  
