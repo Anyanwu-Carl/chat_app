@@ -1,16 +1,30 @@
-# chat_app
+# Chat App (Flutter + Firebase)
 
-A new Flutter project.
+A real-time chat application built with Flutter and Firebase.  
+This project shows how to integrate Firebase Authentication and a real-time database.
 
-## Getting Started
+## 💬 Features
+- Email/password login & signup
+- Real-time chat messaging
+- Simple and clean chat UI
 
-This project is a starting point for a Flutter application.
+## 🛠 Tech Stack
+- Flutter & Dart
+- Firebase Authentication
+- Firebase Realtime Database / Firestore
 
-A few resources to get you started if this is your first Flutter project:
+## 📸 Screenshots
+![Login Screen](screenshots/login.png)
+![Chat Screen](screenshots/chat.png)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## ▶️ How to Run
+1. Clone the repo  
+2. Run `flutter pub get`  
+3. Add your `google-services.json` / `GoogleService-Info.plist` in the `android` / `ios` folders  
+4. Run `flutter run`
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📌 Highlights
+- Authentication flows with Firebase
+- Real-time message updates
+- State management with setState / provider
+
